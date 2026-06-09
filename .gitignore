@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.secret
+
+# Logs
+logging files/
+*.log
+
+# Generated files
+*.pdf
+
+# Local data
+posts.csv
